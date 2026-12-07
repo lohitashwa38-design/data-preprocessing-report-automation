@@ -1,0 +1,6 @@
+Order ID,Order Date,Region,Product,Revenue
+1001,2026-01-05,north,Laptop,1200.50
+1001,2026-01-05,north,Laptop,1200.50
+1002,2026/01/08, SOUTH ,Monitor,
+1003,invalid_date,East,Keyboard,75.00
+1004,2026-01-12,,Mouse,25.00

@@ -1,0 +1,4 @@
+order_id,order_date,region,product,revenue
+1001,2026-01-05,North,Laptop,1200.5
+1002,2026-01-08,South,Monitor,75.0
+1004,2026-01-12,Unknown,Mouse,25.0
